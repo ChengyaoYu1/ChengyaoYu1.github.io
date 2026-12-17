@@ -61,9 +61,9 @@ My current research lies at the intersection of statistical theory and artificia
   * [IEEE Transactions on Mobile Computing (TMC)](https://ieeexplore.ieee.org/xpl/issues?punumber=7755&isnumber=11676226)
 
 * **Conference Reviewer:**
+  * [The Web Conference (WWW)](https://www2027.thewebconf.org/)
   * [International Conference on Learning Representations (ICLR)](https://iclr.cc/)
   * [Association for the Advancement of Artificial Intelligence (AAAI)](https://aaai.org/)
-
 
 <h1 class="section-heading section-heading--awards">
   <span class="section-heading__icon">
@@ -71,6 +71,7 @@ My current research lies at the intersection of statistical theory and artificia
   </span>Awards
 </h1>
 
+* **Outstanding Student (for Master students)** — SUSTech, November 2026
 * **National Scholarship (for Master students)** — Ministry of Education (MOE), October 2026
 * **BYD Scholarship (for Master students)** — BYD, October 2026
 * **National Second Prize in BdRace** — CUMCM, June 2024
