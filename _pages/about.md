@@ -44,7 +44,7 @@ My current research lies at the intersection of statistical theory and artificia
 * **Oct 2025:** [Random Weighting Approximation of M-estimators with Increasing Dimensions of Parameter](/publication/2025-10-15-random-weighting) was accepted by *Statistica Sinica*.
 
 
-<h1 class="section-heading section-heading--publications"><span class="section-heading__icon"><i class="fa-solid fa-book-bookmark"></i></span>Selected Publications</h1>
+<h1 class="section-heading section-heading--publications"><span class="section-heading__icon"><i class="fa-solid fa-book-bookmark"></i></span>Part Publications</h1>
 
 <p class="publication-legend">(* equal contribution; † corresponding author; ‡ supervised student)</p>
 
