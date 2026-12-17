@@ -35,6 +35,8 @@ My current research lies at the intersection of statistical theory and artificia
 
 <h1 class="section-heading section-heading--news"><span class="section-heading__icon"><i class="fa-solid fa-bolt"></i></span>News</h1>
 
+* **Dec 2026:** [On the Pitfalls of Verbalized Confidence Priors for Calibrating Large Reasoning Models](/publication/2026-09-27-verbalized) and [High-Order Drifting Models](/publication/2026-12-18-Drifting) were accepted at *ICLR 2027*.
+
 * **Sep 2026:** [Residual Calibration via Local Feature-Space Refinement](/publication/2026-05-22-calibration) was accepted at *NeurIPS 2026*.
   
 * **May 2026:** [Anytime Safe PAC Efficient Reasoning](/publication/2026-01-31-anytime-safe-pac) was accepted at *ICML 2026* and *ES-Reasoning @ ICLR 2026*.
