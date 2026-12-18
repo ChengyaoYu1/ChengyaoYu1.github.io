@@ -1,8 +1,8 @@
 ---
 permalink: /
 title: "About Me"
-seo_title: "Chengyao Yu | Statistics and Reliable AI"
-description: "Chengyao Yu is an M.S. student at SUSTech researching reliable artificial intelligence, multiple hypothesis testing, and distribution approximation."
+seo_title: "Chengyao Yu | Trustworthy and Efficient AI"
+description: "Chengyao Yu is an M.S. student at SUSTech researching trustworthy and efficient AI and statistics."
 author_profile: true
 redirect_from: 
   - /about/
