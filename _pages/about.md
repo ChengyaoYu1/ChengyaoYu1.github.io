@@ -10,14 +10,14 @@ redirect_from:
 ---
 
 <p class="home-intro">
-I am currently an M.S. student (September 2025–June 2027) in the Department of Statistics and Data Science at the <strong>Southern University of Science and Technology (SUSTech)</strong>, advised by Professor <a href="https://sai.cuhk.edu.cn/en/teacher/162"><strong>Bingyi Jing</strong></a>.
+I am currently a M.S. student (September 2025–June 2027) in the Department of Statistics and Data Science at the <strong>Southern University of Science and Technology (SUSTech)</strong>, advised by Professor <a href="https://sai.cuhk.edu.cn/en/teacher/162"><strong>Bingyi Jing</strong></a>.
 </p>
 
 <p>
-During my undergraduate studies, I had the privilege of receiving guidance from Professors <a href="https://bs.ustc.edu.cn/chinese/profile-106.html"><strong>Zhanfeng Wang</strong></a>, <a href="https://mypage.zjgsu.edu.cn/tjysjkx/mrx/main.htm"><strong>Ruixing Ming</strong></a>, and <a href="https://sai.cuhk.edu.cn/en/teacher/162"><strong>Bingyi Jing</strong></a>. I also benefited from valuable advice and support from Professor <a href="https://phs.queensu.ca/faculty-research/dongsheng-tu"><strong>Dongsheng Tu</strong></a> and <a href="https://tjsj.zjgsu.edu.cn/2021/1222/c2634a105088/page.htm"><strong>Min Xiao</strong></a>.
+During my undergraduate studies, I had the privilege of receiving guidance from Professors <a href="https://bs.ustc.edu.cn/chinese/profile-106.html"><strong>Zhanfeng Wang</strong></a>, <a href="https://mypage.zjgsu.edu.cn/tjysjkx/mrx/main.htm"><strong>Ruixing Ming</strong></a>, and <a href="https://sai.cuhk.edu.cn/en/teacher/162"><strong>Bingyi Jing</strong></a>. I also benefited from valuable advice and support from Professors <a href="https://phs.queensu.ca/faculty-research/dongsheng-tu"><strong>Dongsheng Tu</strong></a> and <a href="https://tjsj.zjgsu.edu.cn/2021/1222/c2634a105088/page.htm"><strong>Min Xiao</strong></a>.
 </p>
 
-My current research lies at the intersection of statistical theory and artificial intelligence. Recently, I have also been exploring other areas related to embodied intelligence, fields that I find truly fascinating. 
+My current research lies at the intersection of statistics and artificial intelligence. Recently, I have also been exploring other areas related to embodied intelligence, fields that I find truly fascinating. 
 
 <div class="profile-actions" aria-label="Profile links">
   <a class="btn btn--primary" href="/publications/">Publications</a>
@@ -29,19 +29,19 @@ My current research lies at the intersection of statistical theory and artificia
 <h1 class="section-heading section-heading--research"><span class="section-heading__icon"><i class="fa-solid fa-atom"></i></span>Research Interests</h1>
 
 * **Embodied Intelligence**
-* **Trustworthy AI**
+* **Trustworthy and Efficient AI**
 * **Multiple Hypothesis Testing**
 * **High-dimensional Asymptotic Theory**
 
 <h1 class="section-heading section-heading--news"><span class="section-heading__icon"><i class="fa-solid fa-bolt"></i></span>News</h1>
 
-* Dec 2026: [On the Pitfalls of Verbalized Confidence Priors for Calibrating Large Reasoning Models](/publication/2026-09-27-verbalized) and [High-Order Drifting Models](/publication/2026-12-18-Drifting) were accepted at **ICLR 2027**.
+* Dec 2026: Two papers including [On the Pitfalls of Verbalized Confidence Priors for Calibrating Large Reasoning Models](/publication/2026-09-27-verbalized) and [High-Order Drifting Models](/publication/2026-12-18-Drifting) are accepted at **ICLR 2027**.
 
-* Sep 2026: [Residual Calibration via Local Feature-Space Refinement](/publication/2026-05-22-calibration) was accepted at **NeurIPS 2026**.
+* Sep 2026: [Residual Calibration via Local Feature-Space Refinement](/publication/2026-05-22-calibration) is accepted at **NeurIPS 2026**.
   
-* May 2026: [Anytime Safe PAC Efficient Reasoning](/publication/2026-01-31-anytime-safe-pac) was accepted at **ICML 2026** and **ES-Reasoning @ ICLR 2026**.
+* May 2026: [Anytime Safe PAC Efficient Reasoning](/publication/2026-01-31-anytime-safe-pac) is accepted at **ICML 2026** and **ES-Reasoning @ ICLR 2026**.
   
-* Oct 2025: [Random Weighting Approximation of M-estimators with Increasing Dimensions of Parameter](/publication/2025-10-15-random-weighting) was accepted by **Statistica Sinica**.
+* Oct 2025: [Random Weighting Approximation of M-estimators with Increasing Dimensions of Parameter](/publication/2025-10-15-random-weighting) is accepted by **Statistica Sinica**.
 
 
 <h1 class="section-heading section-heading--publications"><span class="section-heading__icon"><i class="fa-solid fa-book-bookmark"></i></span>Selected Publications</h1>
