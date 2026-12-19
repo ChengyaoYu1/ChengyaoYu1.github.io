@@ -39,7 +39,7 @@ My current research lies at the intersection of statistics and artificial intell
 
 * Sep 2026: [Residual Calibration via Local Feature-Space Refinement](/publication/2026-05-22-calibration) is accepted at **NeurIPS 2026**.
   
-* May 2026: [Anytime Safe PAC Efficient Reasoning](/publication/2026-01-31-anytime-safe-pac) is accepted at **ICML 2026** and **ES-Reasoning @ ICLR 2026**.
+* May 2026: [Anytime Safe PAC Efficient Reasoning](/publication/2026-01-31-anytime-safe-pac) is accepted at **ICML 2026**.
   
 * Oct 2025: [Random Weighting Approximation of M-estimators with Increasing Dimensions of Parameter](/publication/2025-10-15-random-weighting) is accepted by **Statistica Sinica**.
 
