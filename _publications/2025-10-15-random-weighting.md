@@ -1,5 +1,5 @@
 ---
-title: "Random Weighting Approximation of M-estimators with Increasing Dimensions of Parameter"
+title: "Random Weighting Approximation of M-estimators with Increasing Dimensions of Parameter (Old version)"
 collection: publications
 permalink: /publication/2025-10-15-random-weighting
 date: 2025-12-25
