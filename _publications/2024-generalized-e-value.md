@@ -1,5 +1,5 @@
 ---
-title: "A Generalized E-value Feature Detection Method with FDR Control at Multiple Resolutions"
+title: "A Generalized E-value Feature Detection Method with FDR Control at Multiple Resolutions (Old version)"
 collection: publications
 permalink: /publication/2024-generalized-e-value
 date: 2024-9-20
