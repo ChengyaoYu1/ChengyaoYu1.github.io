@@ -1,0 +1,33 @@
+{% assign paper = include.paper %}
+{% assign year = paper.date | date: "%Y" %}
+{% assign venue = paper.venue | strip %}
+{% assign venue_end = venue | split: ', ' | last %}
+{% assign venue_year = venue_end | plus: 0 %}
+{% assign authors = paper.citation | strip_html | strip | split: ',' %}
+{% assign abstract = paper.htmlurl %}
+{% assign pdf = paper.paperurl | remove_first: 'https://chengyaoyu1.github.io' %}
+{% if pdf contains 'arxiv.org/pdf/' %}
+  {% assign abstract = pdf | replace: '/pdf/', '/abs/' | remove: '.pdf' %}
+{% endif %}
+<article class="paper" data-year="{{ year }}">
+  {% unless include.detail %}
+    <h3><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></h3>
+  {% endunless %}
+  <div class="authors">
+    {%- for person in authors -%}
+      {%- assign author_name = person | strip -%}
+      {%- unless forloop.first -%}
+        {%- if forloop.last -%}{% if authors.size > 2 %},{% endif %} and {% else %}, {% endif -%}
+      {%- endunless -%}
+      <span{% if author_name contains site.name %} class="self"{% endif %}>{{ author_name | escape }}</span>
+    {%- endfor -%}
+  </div>
+  <div class="venue">{% if venue_year >= 1900 and venue_year <= 2100 %}{% assign suffix = venue_end | prepend: ', ' %}<em>{{ venue | remove: suffix | escape }}</em>, {{ venue_year }}{% else %}<em>{{ venue | escape }}</em>, {{ year }}{% endif %}</div>
+  {% if abstract or paper.paperurl or paper.oldurl %}
+    <div class="links">
+      {% if abstract %}<a href="{{ abstract | escape }}" target="_blank" rel="noopener">HTML</a>{% endif %}
+      {% if paper.paperurl %}<a href="{% if pdf contains '://' %}{{ pdf | escape }}{% else %}{{ pdf | relative_url }}{% endif %}" target="_blank" rel="noopener">PDF</a>{% endif %}
+      {% if paper.oldurl %}<a href="{{ paper.oldurl | escape }}" target="_blank" rel="noopener">Old version</a>{% endif %}
+    </div>
+  {% endif %}
+</article>

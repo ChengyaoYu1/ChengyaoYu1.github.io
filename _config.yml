@@ -10,10 +10,10 @@
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Chengyao Yu"
-title_separator          : "-"
+title_separator          : "|"
 name                     : &name "Chengyao Yu"
-description              : &description "Chengyao Yu is a statistics researcher at SUSTech working on reliable artificial intelligence, multiple hypothesis testing, and distribution approximation."
-url                      : https://ChengyaoYu1.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+description              : &description "Chengyao Yu is an M.S. student at SUSTech studying trustworthy and efficient AI, embodied intelligence, multiple hypothesis testing, and high-dimensional asymptotic theory."
+url                      : https://chengyaoyu1.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : ""
 repository               : "ChengyaoYu1/ChengyaoYu1.github.io"
@@ -23,7 +23,7 @@ repository               : "ChengyaoYu1/ChengyaoYu1.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "chengyao-yu.webp"
   name             : "Chengyao Yu"
   pronouns         : # example: "she/her"  
   bio              : ""
@@ -35,7 +35,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=nl83_tUAAAAJ&hl=zh-CN&oi=ao"
+  googlescholar    : "https://scholar.google.com/citations?user=nl83_tUAAAAJ&hl=en"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0009-0008-7259-9100"
@@ -142,7 +142,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "profile.png"
+og_image                 : "chengyao-yu.webp"
 og_description           : *description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
@@ -168,6 +168,8 @@ include:
   - _pages
   - files
 exclude:
+  # A legacy copy at the root shares a permalink with the current RCS record.
+  - 2026-07-22-RCS.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -266,8 +268,8 @@ defaults:
       path: ""
       type: teaching
     values:
-      layout: single
-      author_profile: true
+      layout: record
+      author_profile: false
       share: true
       comments: true
   # _publications
@@ -275,8 +277,8 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
-      author_profile: true
+      layout: record
+      author_profile: false
       share: true
       comments: true
   # _talks
@@ -284,8 +286,8 @@ defaults:
       path: ""
       type: talks
     values:
-      layout: talk
-      author_profile: true
+      layout: record
+      author_profile: false
       share: true
 
 

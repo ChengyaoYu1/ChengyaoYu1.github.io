@@ -1,0 +1,196 @@
+/* All type is served locally, including the existing social icon fonts. */
+@font-face {
+  font-family: Roboto;
+  src: url("../fonts/roboto.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Roboto;
+  src: url("../fonts/roboto-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face { font-family: Brands; src: url("../webfonts/fa-brands-400.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: Solid; src: url("../webfonts/fa-solid-900.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: Academicons; src: url("../fonts/academicons.woff") format("woff"); font-display: block; }
+
+:root {
+  --bg: #fff;
+  --fg: #000;
+  --accent: #b509ac;
+  --line: rgb(0 0 0 / 10%);
+  --foot-bg: #1c1c1d;
+  --foot-fg: #e8e8e8;
+  --foot-link: #fff;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #1c1c1d;
+  --fg: #e8e8e8;
+  --accent: #2698ba;
+  --line: #424246;
+  --foot-bg: #e8e8e8;
+  --foot-fg: #1c1c1d;
+  --foot-link: #000;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg: #1c1c1d;
+    --fg: #e8e8e8;
+    --accent: #2698ba;
+    --line: #424246;
+    --foot-bg: #e8e8e8;
+    --foot-fg: #1c1c1d;
+    --foot-link: #000;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 4.5rem; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding: calc(3.5rem + 1px) 0 70px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 300 1rem/1.5 Roboto, sans-serif;
+}
+.container { width: 100%; max-width: 800px; margin: auto; padding: 0 15px; }
+main.container { margin-top: 3rem; overflow-wrap: break-word; }
+h1, h2 { margin: 0 0 .5rem; font-weight: 300; line-height: 1.2; }
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h1.page-title { margin-bottom: 2rem; }
+p, ol, ul { margin: 0 0 1rem; }
+b { font-weight: 700; }
+strong { font-weight: 500; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h2 a { color: inherit; }
+button { background: none; padding: 0; border: 0; color: inherit; font: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.visually-hidden, .skip:not(:focus) {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+}
+.skip:focus { position: fixed; top: .5rem; left: .5rem; z-index: 4; background: var(--bg); padding: .25rem; }
+[hidden] { display: none !important; }
+
+/* The about page uses the name in the article. Inner pages use it in the header. */
+.masthead {
+  position: fixed; inset: 0 0 auto; z-index: 3;
+  background: var(--bg); opacity: .95; border-bottom: 1px solid var(--line);
+}
+.masthead nav { display: flex; align-items: center; min-height: 3.5rem; padding-block: .5rem; }
+nav a { color: inherit; }
+.brand { font-size: 1.25rem; white-space: nowrap; }
+#navigation { display: flex; margin-left: auto; align-items: center; }
+#navigation a { padding: .5rem; }
+#navigation a[aria-current] { font-weight: 400; color: var(--accent); }
+nav a:hover, #theme:hover, #menu:hover { text-decoration: none; color: var(--accent); }
+#theme { display: flex; padding: .75rem .375rem .75rem 1rem; }
+#theme svg > *, #menu { display: none; }
+:root:not([data-theme]) #theme .system,
+[data-theme="light"] #theme .light,
+[data-theme="dark"] #theme .dark { display: block; }
+#progress {
+  position: absolute; top: 100%; width: 100%; height: 1px; background: var(--accent);
+  transform: scaleX(0); transform-origin: left;
+}
+footer {
+  position: fixed; inset: auto 0 0;
+  background: var(--foot-bg); color: var(--foot-fg);
+  font-size: .75rem; text-align: center; z-index: 2;
+}
+footer .container { padding-block: 9px 8px; }
+footer a { color: var(--foot-link); }
+footer a:hover { color: var(--accent); text-decoration: none; }
+
+/* Frame the landscape photo as a portrait without changing its content. */
+.intro { display: flow-root; }
+.portrait {
+  float: right; width: 30%; aspect-ratio: 3 / 4; margin: 0 0 1rem 1rem;
+  overflow: hidden; border-radius: 4px;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 16%), 0 2px 10px rgb(0 0 0 / 12%);
+}
+.portrait img {
+  display: block; width: 345%; height: auto; max-width: none;
+  margin-left: -118%; margin-top: -25%;
+}
+.contact a { white-space: nowrap; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; text-align: left; }
+th, td { padding: .6rem .3rem; vertical-align: top; }
+th { width: 20%; font-weight: 700; }
+#news strong { white-space: nowrap; }
+main > section + section { margin-top: 1.5rem; }
+.social { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1.5rem; }
+.social a { color: inherit; font: 400 4rem/1.5 Brands; }
+.social .mail { font-family: Solid; }
+.social .scholar { font-family: Academicons; }
+.social a:hover { color: var(--accent); text-decoration: none; }
+.activities li { margin: 0 0 .5rem; }
+
+/* Bibliography */
+#bibsearch {
+  width: 100%; max-width: 350px; border-radius: 6px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 5%);
+  padding: 8px 12px; font: inherit; border: 1px solid var(--line);
+  background: var(--bg); color: var(--fg);
+}
+#bibsearch:focus { outline: 1px solid var(--accent); outline-offset: 0; }
+#results:not(.visually-hidden) { margin-top: 2rem; }
+.year h2 {
+  color: var(--line); border-top: 1px solid currentColor; padding-top: 1rem;
+  margin: 2rem 0 1rem; text-align: right;
+}
+.bibliography { list-style: none; padding: 0; }
+.bibliography li { margin: 0 0 1rem; width: calc(83.333333% - 5px); }
+.paper h3 { font: 400 1rem/1.5 Roboto, sans-serif; margin: 0; }
+.paper h3 a { color: inherit; }
+.paper h3 a:hover { color: var(--accent); }
+.authors .self { border-bottom: 1px solid; }
+.more-authors { color: #828282; border-bottom: 1px dashed; line-height: 1.15; }
+.more-authors:hover { color: inherit; }
+.links { display: flex; flex-wrap: wrap; column-gap: 10px; }
+.links a {
+  display: inline-block; color: inherit; border: 1px solid; border-radius: 2px;
+  padding: .25rem 1rem; margin: .375rem 0; font-size: .64rem;
+  font-weight: 400; text-transform: uppercase;
+}
+.links a:hover { color: var(--accent); text-decoration: none; }
+.contributions { font-size: .875rem; display: flex; gap: .15rem 1rem; flex-wrap: wrap; }
+.paper + .contributions, .publications + .contributions { margin-top: 2rem; }
+::highlight(search-results) { background-color: #ffdf80; color: #111; }
+
+@media (max-width: 575px) {
+  .masthead nav { flex-wrap: wrap; }
+  #menu { display: block; margin-left: auto; padding: .75rem; }
+  #menu span { display: block; width: 22px; height: 2px; border-radius: 1px; background-color: currentColor; }
+  #menu span + span { margin-top: 4px; }
+  #menu[aria-expanded="true"] span:first-child { transform: translateY(6px) rotate(45deg); }
+  #menu[aria-expanded="true"] span:last-child { transform: translateY(-6px) rotate(-45deg); }
+  #menu[aria-expanded="true"] span:nth-child(2) { visibility: hidden; }
+  #navigation { width: 100%; flex-direction: column; align-items: flex-end; }
+  #navigation a { width: 100%; text-align: right; padding-right: .75rem; }
+  #theme { padding-right: .75rem; }
+  #menu[aria-expanded="false"] + #navigation { display: none; }
+  .portrait { float: none; width: 100%; margin-left: 0; }
+  .bibliography li { width: 100%; }
+  th { white-space: nowrap; width: 1%; padding-right: .75rem; }
+  #academic-services th, #education th { white-space: normal; width: 26%; }
+  .social { gap: .75rem; }
+  .social a { font-size: min(4rem, 17vw); }
+  .links a { padding-block: .45rem; font-size: .75rem; }
+  .page-title { overflow-wrap: anywhere; }
+  body { padding-bottom: 5rem; }
+}
+@media print {
+  :root { --fg: #000 !important; --bg: #fff !important; --line: #555 !important; --accent: #000 !important; }
+  .masthead, footer, .social, #bibsearch, #results { display: none; }
+  body { padding: 0; }
+  main.container { margin-top: 0; }
+  .paper, tr { break-inside: avoid; }
+  h2 { break-after: avoid; }
+}

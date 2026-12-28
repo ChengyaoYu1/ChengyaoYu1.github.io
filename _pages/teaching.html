@@ -1,12 +1,14 @@
 ---
-layout: archive
-title: "Teaching"
+layout: academic
+title: teaching
 permalink: /teaching/
-author_profile: true
 ---
-
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% assign courses = site.teaching | sort: 'date' | reverse | group_by: 'venue' %}
+{% for school in courses %}
+  <h2>{{ school.name | escape }}</h2>
+  <ul class="activities">
+    {% for course in school.items %}
+      <li><strong>{{ course.date | date: '%B %Y' }}</strong> · <a href="{{ course.url | relative_url }}">{{ course.title | escape }}</a> ({{ course.type }})</li>
+    {% endfor %}
+  </ul>
 {% endfor %}

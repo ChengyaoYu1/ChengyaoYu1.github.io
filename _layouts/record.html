@@ -1,0 +1,14 @@
+---
+layout: academic
+---
+{% if page.collection == 'publications' %}
+  {% include paper.html paper=page detail=true %}
+  {{ content }}
+  {% include contributions.html %}
+  <p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+{% else %}
+  <p><strong>{{ page.type | escape }}</strong> at {{ page.venue | escape }}<br>
+  {{ page.location | escape }} · {% if page.collection == 'talks' %}{{ page.date | date: '%B %-d, %Y' }}{% else %}{{ page.date | date: '%B %Y' }}{% endif %}</p>
+  {{ content }}
+  <p><a href="{{ page.collection | prepend: '/' | append: '/' | relative_url }}">{{ page.collection | capitalize }}</a></p>
+{% endif %}
