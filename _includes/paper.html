@@ -23,9 +23,7 @@
     {%- endfor -%}
   </div>
   <div class="venue">
-    {% if paper.show_full_date %}
-      <em>{{ venue | escape }}</em>, <time datetime="{{ paper.date | date: '%Y-%m-%d' }}">{{ paper.date | date: '%B %-d, %Y' }}</time>
-    {% elsif venue_year >= 1900 and venue_year <= 2100 %}
+    {% if venue_year >= 1900 and venue_year <= 2100 %}
       {% assign suffix = venue_end | prepend: ', ' %}<em>{{ venue | remove: suffix | escape }}</em>, {{ venue_year }}
     {% else %}
       <em>{{ venue | escape }}</em>, {{ year }}
