@@ -38,7 +38,7 @@
         </button>
         <div id="navigation">
           {% for link in site.data.navigation.main %}
-            <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% elsif page.collection == link.title %} aria-current="location"{% endif %}>{{ link.title }}</a>
+            <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% elsif page.collection == link.title %} aria-current="location"{% endif %}>{{ link.title | capitalize }}</a>
           {% endfor %}
           <button type="button" id="theme" title="Change theme" aria-label="Change theme">
             <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">

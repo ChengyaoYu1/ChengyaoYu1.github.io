@@ -1,7 +1,7 @@
 ---
 layout: academic
 permalink: /
-title: about
+title: About
 seo_title: "Chengyao Yu"
 description: "Chengyao Yu is an M.S. student at SUSTech researching statistics, trustworthy and efficient AI, and embodied intelligence."
 redirect_from:
@@ -25,7 +25,7 @@ redirect_from:
 </div>
 
 <section id="news">
-  <h2>news</h2>
+  <h2>News</h2>
   <table>
     <tbody>
       <tr>
@@ -49,7 +49,7 @@ redirect_from:
 </section>
 
 <section id="academic-services">
-  <h2>academic services</h2>
+  <h2>Academic Services</h2>
   <table>
     <tbody>
       <tr>
@@ -67,7 +67,7 @@ redirect_from:
 </section>
 
 <section id="awards">
-  <h2>awards</h2>
+  <h2>Awards</h2>
   <table>
     <tbody>
       <tr><th scope="row">Nov 2026</th><td>Outstanding Student (master’s level), SUSTech</td></tr>
@@ -82,7 +82,7 @@ redirect_from:
 </section>
 
 <section id="education">
-  <h2>education</h2>
+  <h2>Education</h2>
   <table>
     <tbody>
       <tr>
@@ -98,7 +98,7 @@ redirect_from:
 </section>
 
 <section id="selected-publications">
-  <h2><a href="{{ '/publications/' | relative_url }}">selected publications</a></h2>
+  <h2><a href="{{ '/publications/' | relative_url }}">Selected Publications</a></h2>
   {% include contributions.html %}
   <ol class="bibliography">
     {% assign selected = site.publications | where: 'selected', true | sort: 'date' | reverse %}
@@ -106,7 +106,7 @@ redirect_from:
       <li>{% include paper.html paper=paper %}</li>
     {% endfor %}
   </ol>
-  <p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+  <p><a href="{{ '/publications/' | relative_url }}">All Publications</a></p>
 </section>
 
 <div class="social" role="group" aria-label="Contact and academic profiles">
