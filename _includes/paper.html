@@ -19,10 +19,18 @@
       {%- unless forloop.first -%}
         {%- if forloop.last -%}{% if authors.size > 2 %},{% endif %} and {% else %}, {% endif -%}
       {%- endunless -%}
-      <span{% if author_name contains site.name %} class="self"{% endif %}>{{ author_name | escape }}</span>
+      <span{% if author_name contains site.name %} class="self"{% endif %}>{{ author_name | remove: ' et al.' | escape }}</span>{% if author_name contains ' et al.' %} et al.{% endif %}
     {%- endfor -%}
   </div>
-  <div class="venue">{% if venue_year >= 1900 and venue_year <= 2100 %}{% assign suffix = venue_end | prepend: ', ' %}<em>{{ venue | remove: suffix | escape }}</em>, {{ venue_year }}{% else %}<em>{{ venue | escape }}</em>, {{ year }}{% endif %}</div>
+  <div class="venue">
+    {% if paper.show_full_date %}
+      <em>{{ venue | escape }}</em>, <time datetime="{{ paper.date | date: '%Y-%m-%d' }}">{{ paper.date | date: '%B %-d, %Y' }}</time>
+    {% elsif venue_year >= 1900 and venue_year <= 2100 %}
+      {% assign suffix = venue_end | prepend: ', ' %}<em>{{ venue | remove: suffix | escape }}</em>, {{ venue_year }}
+    {% else %}
+      <em>{{ venue | escape }}</em>, {{ year }}
+    {% endif %}
+  </div>
   {% if abstract or paper.paperurl or paper.oldurl %}
     <div class="links">
       {% if abstract %}<a href="{{ abstract | escape }}" target="_blank" rel="noopener">HTML</a>{% endif %}
